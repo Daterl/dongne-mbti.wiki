@@ -4,7 +4,7 @@
 - [[Home]]
 
 ### Daily Log
-_아직 로그가 없습니다_
+- [[Daily-Log-2026-04-08]]
 
 ### Checkpoints
 _아직 체크포인트가 없습니다_
