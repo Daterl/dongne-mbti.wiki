@@ -5,6 +5,7 @@
 - [[Agent-Architecture]]
 
 ### Daily Log
+- [[Daily-Log-2026-04-09]]
 - [[Daily-Log-2026-04-08]]
 
 ### Checkpoints

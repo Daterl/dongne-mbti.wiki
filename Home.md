@@ -11,7 +11,7 @@
 | Phase | 기간 | 작업 | 상태 |
 |-------|------|------|------|
 | 1: 데이터 준비 | 4/8 | EDA + 4축 로직 + DONGNE_MASTER | ✅ 완료 |
-| 2: Cortex AI 파이프라인 | 4/9 | Classify → Complete → Search → Analyst → Agent | 🔄 진행 중 (50%) |
+| 2: Cortex AI 파이프라인 | 4/9 | Classify → Complete → Search → Analyst → Agent | 🔄 진행 중 (80%) |
 | 3: Streamlit UI | 4/10 | 3탭 앱 (카드 + 대화 + 차트) | 예정 |
 | 4: 테스트 + 제출 | 4/11~12 | E2E + 데모 영상 + PPT + ZIP | 예정 |
 
