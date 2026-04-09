@@ -8,7 +8,7 @@
 - [[Daily-Log-2026-04-08]]
 
 ### Checkpoints
-_아직 체크포인트가 없습니다_
+- [[Checkpoint-Phase-1-2]] — Phase 1 완료 + Phase 2 진행 현황 (4/8~4/9)
 
 ### Decisions
 _아직 의사결정 기록이 없습니다_
